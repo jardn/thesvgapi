@@ -1,0 +1,2 @@
+- pm run dev : 运行原生的 vercel dev （需要登录）。
+- npm run test-server : 无需登录的本地快速测试。
